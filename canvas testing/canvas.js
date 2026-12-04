@@ -30,7 +30,7 @@ ctx.fillStyle = "#2F6Bff"
 ctx.fill();
 ctx.stroke();
 
-
+//draw shape function
 function drawShape(ctx, xPos, yPos, color){
     ctx.beginPath();
     ctx.moveTo(xPos,yPos);
@@ -44,3 +44,19 @@ function drawShape(ctx, xPos, yPos, color){
 }
 
 drawShape(ctx, 100,100, "rgb(92, 211, 23)");
+
+//draw smile
+function drawSmile(ctx, xPos, yPos){
+    ctx.beginPath();
+    ctx.arc(xPos, yPos, 100, 0, 2 * Math.PI);
+    
+    ctx.fillStyle = "rgb(251, 255, 0)";
+    ctx.fill();
+
+    ctx.strokeStyle = "rgb(0, 0, 0)";
+    ctx.lineWidth = 5;
+    ctx.stroke();
+
+}
+
+drawSmile(ctx, 150, 200);

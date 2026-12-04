@@ -1,1 +1,2 @@
-#painting app
+# painting app
+- a painting app
