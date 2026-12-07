@@ -49,7 +49,6 @@ drawShape(ctx, 100,100, "rgb(92, 211, 23)");
 function drawSmile(ctx, xPos, yPos){
     ctx.beginPath();
     ctx.arc(xPos, yPos, 100, 0, 2 * Math.PI);
-    
     ctx.fillStyle = "rgb(251, 255, 0)";
     ctx.fill();
 
@@ -57,6 +56,15 @@ function drawSmile(ctx, xPos, yPos){
     ctx.lineWidth = 5;
     ctx.stroke();
 
+    ctx.beginPath();
+    ctx.arc(xPos+ 5, yPos + 5, 10, 0, 2 * Math.PI);
+    ctx.fillStyle = "rgb(0, 0, 0)";
+    ctx.fill();
+
+    ctx.beginPath();
+    ctx.arc(xPos+ 40, yPos + 5, 10, 0, 2 * Math.PI);
+    ctx.fillStyle = "rgb(0, 0, 0)";
+    ctx.fill();
 }
 
 drawSmile(ctx, 150, 200);
